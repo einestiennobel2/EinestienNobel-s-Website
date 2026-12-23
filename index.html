@@ -27,13 +27,19 @@
     </ul>
     <h2>Random fact of the Day</h2>
     <div style="border: 2px solid; padding: 2em; text-align: center" id="factDiv">
+      <b>Fact #</b><b id="factNum"></b><br>
       <script>
-        const factList = [`Fact #1: Hedgehogs are not rodents. Rodents have ever-growing buck teeth, while hedgehogs have canine teeth.`]
+        const factList = [`Hedgehogs are not rodents. Rodents have ever-growing buck teeth, while hedgehogs have canine teeth.`]
         const para = document.createElement("p");
-        const fact = document.createTextNode(factList[Math.floor(Math.random() * factList.length)]);
+        const span = document.createElement("span");
+        const randFact = factList[Math.floor(Math.random() * factList.length)]
+        const fact = document.createTextNode(randFact);
         para.appendChild(fact);
         const factdiv = document.getElementById("factDiv");
+        const factnum = document.getElementById("factNum");
         factdiv.appendChild(para);
+        span.appendChild(factList.indexOf(randFact));
+        factnum.appendChild(span);
       </script>
     </div>
   </body>
