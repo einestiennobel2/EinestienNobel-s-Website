@@ -30,7 +30,7 @@
       <script>
         const factList = [`<b>Fact #1</b><br>Hedgehogs are not rodents. Rodents have ever-growing buck teeth, while hedgehogs have canine teeth.`]
         const para = document.createElement("p");
-        const fact = "factList[Math.floor(Math.random() * factList.length)]";
+        const fact = factList[Math.floor(Math.random() * factList.length)];
         para.appendChild(fact);
         const factdiv = document.getElementById("factDiv");
         factdiv.appendChild(para);
