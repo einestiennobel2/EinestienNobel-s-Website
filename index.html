@@ -35,12 +35,13 @@
         const para = document.createElement("p");
         const num = document.createElement("span");
         const randFact = factList[Math.floor(Math.random() * factList.length)]
-        const fact = document.createTextNode(randFact);
+        const fact = document.createNodeIterator(randFact);
         para.appendChild(fact);
         const factdiv = document.getElementById("factDiv");
         factdiv.appendChild(para);
         const factnum = document.getElementById("factNum");
         num.appendChild(factList.indexOf(randFact));
+        const factnumber = document.createTextNode(num);
         factnum.appendChild(num);
       </script>
     </div>
