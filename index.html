@@ -29,7 +29,9 @@
     <div style="border: 2px solid; padding: 2em; text-align: center" id="factDiv">
       <b>Fact #</b><b id="factNum"></b><br>
       <script>
-        const factList = [`Hedgehogs are not rodents. Rodents have ever-growing buck teeth, while hedgehogs have canine teeth.`]
+        const factList = [`Hedgehogs are not rodents. Rodents have ever-growing buck teeth, while hedgehogs have canine teeth.`,
+                          `Just because one fraction's denominator is greater than another fraction's denominator, doesn't mean the first fraction is larger than the other. (i.e. <math><mfrac>1 3</mfrac><mo>&gt;</mo><mfrac>1 6</mfrac></math>)`
+                         ]
         const para = document.createElement("p");
         const num = document.createElement("span");
         const randFact = factList[Math.floor(Math.random() * factList.length)]
