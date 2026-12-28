@@ -47,6 +47,9 @@ table.infobox {
 .ipa_parens::after {
   content: "\)";
 }
+td.blank {
+  border: none;
+}
 pre {
   background-color: #dedede;
   font-family: "Courier New";
