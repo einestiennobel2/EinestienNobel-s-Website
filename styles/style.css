@@ -20,7 +20,7 @@ th.corner {
   background-color: #9e9e9e;
 }
 table.infobox {
-  float: left;
+  float: right;
   border-collapse: collapse;
 }
 .ipa_brackets::before {
